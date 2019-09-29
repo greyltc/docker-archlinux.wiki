@@ -6,5 +6,5 @@ curl http://repo1.maven.org/maven2/com/madgag/bfg/$BFG_VER/bfg-$BFG_VER.jar > bf
 java -jar bfg.jar --strip-blobs-bigger-than 20M docker-archlinux.git
 cd docker-archlinux.git
 git reflog expire --expire=now --all && git gc --prune=now --aggressive
-git push
+git push --force --tags origin 'refs/heads/*'
 ```
